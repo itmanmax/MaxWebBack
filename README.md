@@ -1,7 +1,11 @@
 # Max Web Backend
 
-A Go backend API that supports the personal homepage project.
+个人主页配套的 Go 后端 API 项目。
 
-## Status
+## 项目介绍
 
-This repository is kept public as part of the project portfolio. Future updates should add setup steps, screenshots, and deployment notes where relevant.
+这个仓库用于承载个人主页相关的后端接口能力。它和 `my-home-website` 搭配使用，后续可以继续补充接口说明、部署方式和环境变量配置。
+
+## 当前状态
+
+公开保留，作为个人主页后端项目维护。
